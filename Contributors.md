@@ -55,23 +55,17 @@ Apple: http://opengameart.org/content/good-fruits-m484-games
 
 Peach: http://www.publicdomainpictures.net/view-image.php?image=93866&picture=isolated-peach
 
-Croutons:https://pixabay.com/en/food-cro%C3%BBton-bread-1739791/
-
-Peach Juice: Based on Patrick Wang's Apple Juice. Edited by SufurElite.
+Croutons: https://pixabay.com/en/food-cro%C3%BBton-bread-1739791/
 
 Pear: http://www.ttxdictionary.com/2015/04/pear.html
 
 Banana: http://www.fox1023.com/wp-content/uploads/2016/05/banana-2.jpg
-
-French Toast: Created by Jose Santin
 
 Chocolate: http://www.publicdomainpictures.net/view-image.php?image=123141&picture=rick-dark-chocolate-background
 
 Lettuce: https://pixabay.com/en/lettuce-salad-leaves-leaf-green-1517239/
 
 Spoon: https://github.com/gkaretka
-
-Skewer: Created by SufurElite
 
 Coconut:
  https://de.pinterest.com/pin/303500462365459327/
@@ -94,23 +88,15 @@ Pineapple Juice: http://www.pixcove.com/pineapple-juice-drink-concoction-food-pi
 
 Pineapple: http://pngimg.com/download/2726
 
-Brown Sugar: Created by Camellia
-
 Butter: https://commons.wikimedia.org/wiki/File:Western-pack-butter.jpg (resized)
 
 Roast Potatoes: https://pixabay.com/en/country-potatoes-roast-potato-food-712661/ (resized)
-
-Cookie: Created by [gkaretka](https://github.com/gkaretka)
 
 Omelette: http://www.clipartpanda.com/categories/omelet-20clipart
 
 Tomato: https://openclipart.org/detail/225413/minitomato
 
 Salt: https://openclipart.org/detail/210621/spice-pinch-of-salt
-
-Egg: Created by J0hnCena
-
-Boiled Egg: Created by J0hnCena
 
 Potato Salad: https://commons.wikimedia.org/wiki/File:Potato_salad_(1).jpg (Resized)
 
@@ -124,8 +110,6 @@ Fruit Salad: https://pixabay.com/en/desserts-fruit-salad-bowl-stacked-575437/ (R
 
 Grater: https://openclipart.org/detail/180156/grater
 
-Griddle: Created by Ian Santin
-
 Pineapple Pie: http://res.freestockphotos.biz/pictures/17/17487-illustration-of-a-slice-of-pie-pv.png (Resized)
 
 Whisk: https://pixabay.com/en/mixer-electric-appliance-equipment-31112/
@@ -134,27 +118,9 @@ SauteedApple: https://cdn.pixabay.com/photo/2015/10/07/17/13/cherry-pie-976470_9
 
 Sporfe : http://makercommons.org/wp-content/uploads/2014/03/3D_print_4-300x162.png (Resized)
 
-Fork: Created by Patrick Wang
-
-Spatula: Created by Patrick Wang
-
-Apple Juice: Created by Patrick Wang
-
-Orange: Created by Patrick Wang
-
-Orange Juice: Created by Patrick Wang
-
-Pumpkin: Created by Patrick Wang
-
-Pumpkin Pie: Created by Patrick Wang
-
 Starfruit: https://pixabay.com/en/starfruit-fruit-yellow-carambola-159325/
 
 Bean: https://apkpure.com/cn/ginjal-sehat/com.wGinjalSehat (Modified)
-
-Cooked Beans: Created by Minege.
-
-Chopsticks: Created by Minege (Inspired by Freepik)
 
 PecanPie: http://www.pictureicon.com/image/pecan-pie-vector-art-getty-images
 
@@ -174,14 +140,6 @@ Rolling Pin: http://www.freepik.com/free-photo/rolling-pin_622989.htm (Edited)
 
 Juicer: https://pixabay.com/en/juicer-appliance-equipment-machine-575761 (Resized)
 
-Chocolate Cupcake: Created by Harry Wang. 
-
-Cream Cupcake: Created by Harry Wang. 
-
-Pumpkin Soup: Created by TheJYKoder. 
-
-Basting Brush: Created by TheJYKoder. 
-
 VeggiePizza: https://pixabay.com/en/pizza-food-slice-cheese-mushroom-23477/
 
 Cheese: https://pixabay.com/en/cheese-food-yellow-edam-cheese-161179/
@@ -194,11 +152,19 @@ ButterJamSandwich: https://en.wikipedia.org/wiki/File:Peanut-Butter-Jelly-Sandwi
 
 Cocoa Beans: https://pixabay.com/en/coffee-coffee-bean-bean-food-1213247/
 
-Blender:  Created by Benjamin Amos
-
 Fried Chicken: https://pixabay.com/en/chicken-fried-leg-piece-poultry-37807/
 
 Chicken: http://www.clipartpanda.com/clipart_images/shared-by-leonnardo00-9075011
+
+Fig: http://www.fancyicons.com/free-icon/233/fruits-icon-set/free-fig-fruit-icon-png/ 
+
+Blowtorch: https://pixabay.com/en/blowtorch-flame-tool-cutting-156543/
+
+Potato Masher: Created by [András Ottó Földes](https://github.com/andriii25)
+
+Mashed Potatoes: Created by [András Ottó Földes](https://github.com/andriii25) 
+
+CookingPot: Created by starwader
 
 Cleaver： Created by Harry Wang. 
 
@@ -208,10 +174,46 @@ Toast:  Created by Anarav
 
 Fried Rice: Created by TwoTau. 
 
-Fig: http://www.fancyicons.com/free-icon/233/fruits-icon-set/free-fig-fruit-icon-png/ 
+Blender:  Created by Benjamin Amos
 
-Potato Masher, Mashed Potatoes: Created by [András Ottó Földes](https://github.com/andriii25) 
+Chocolate Cupcake: Created by Harry Wang. 
 
-CookingPot: Created by starwader
+Cream Cupcake: Created by Harry Wang. 
 
-Blowtorch: https://pixabay.com/en/blowtorch-flame-tool-cutting-156543/
+Pumpkin Soup: Created by TheJYKoder. 
+
+Basting Brush: Created by TheJYKoder. 
+
+Cooked Beans: Created by Minege.
+
+Chopsticks: Created by Minege
+
+Fork: Created by Patrick Wang
+
+Spatula: Created by Patrick Wang
+
+Apple Juice: Created by Patrick Wang
+
+Orange: Created by Patrick Wang
+
+Orange Juice: Created by Patrick Wang
+
+Pumpkin: Created by Patrick Wang
+
+Pumpkin Pie: Created by Patrick Wang
+
+Peach Juice: Based on Patrick Wang's Apple Juice. Edited by SufurElite.
+
+French Toast: Created by Jose Santin
+
+Skewer: Created by SufurElite
+
+Brown Sugar: Created by Camellia
+
+Cookie: Created by [gkaretka](https://github.com/gkaretka)
+
+Egg: Created by J0hnCena
+
+Boiled Egg: Created by J0hnCena
+
+Griddle: Created by Ian Santin
